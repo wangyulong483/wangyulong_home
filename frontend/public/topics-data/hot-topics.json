@@ -1,36 +1,240 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
-      "id": "a00cff901bd0",
-      "title": "福建师范大学发布大千新文科大模型",
+      "id": "ecd872ccc536",
+      "title": "合肥电网除冰机器人清除线路覆冰 科技保障供电安全",
       "summary": "",
-      "source": "新浪财经",
-      "sourceFeed": "国内 AI 产业",
-      "sourceIcon": "microchip",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbXNVMzUxR3JjcEVrWDI1bGlXeF9xNHUwZkU5clo3NWtQU1ZkOWlHYk9NbFh3bFVyekhKdGZIbWotTnNic1hwWW9sZFhrQzE1THJWdFY3Q1NQaE5mbnQ4WjNPOElfc0JlVTN5LVY1MWtFV0pUUzJKVFloZ2hzWFlaTHNnX0V5Vm5tU2pvcm1QNzZUUllCald3MEpXV0ZLeTFpUzdjdHF0d2o4em5ZQ08xaklldFZkc2ZxUDNEX1ltaWk0VDkwVVVuUUtyZ1ZPUS1jVHdGUlVaTXc?oc=5",
+      "source": "中华网",
+      "sourceFeed": "合肥产业动态",
+      "sourceIcon": "location",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IZENXRkQ2MWV2UlNDTlBualhjWjRrdi05cnYxZTJrWFhxZnFGTno3UndWd2VxUDBkRERxcmI0X2p5OE9VQjh4YlZpbUxUX044VWk2SG1NUGhCQUNTa1JJQWZxOThhQ3FuRE4xN1k2MlE?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-20T13:01:25+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "hefei"
+    },
+    {
+      "id": "abf17c2cd1f2",
+      "title": "三赛联动 “AI造物”安徽人工智能系列赛事收官",
+      "summary": "",
+      "source": "中国科技网",
+      "sourceFeed": "合肥产业动态",
+      "sourceIcon": "location",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Qa2pvSmtMaU55X013TkFXc0hLZng0amRKeUFnc2Z0M1k5NGxsX0pYVTE5LVAxbHduX2ZsRmwyMmtsQzh6NEFzSE5USkJPZG9xUG56OTZaY1VaRmpzdEctY1IxV09UMkNsU1pmZ2RzV1g?oc=5",
       "category": "ai",
       "tags": [
         "ai"
       ],
-      "publishedAt": "2026-12-20T04:47:35+00:00",
+      "publishedAt": "2026-12-20T10:36:35+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "hefei"
+    },
+    {
+      "id": "e6d716adaaa6",
+      "title": "【视频】全网首台激光雷达蓝牌MPV？魏牌高山8HEV城市NOA实测",
+      "summary": "",
+      "source": "汽车之家",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BVVBSRC1ucGg3OGhjeEo5X1lrQ2hFM19VRGp5Tm1rQlpKTDlKRE9hakJERmtmVF8zeWthaXpYdUhLWlhUQWtoTWJHelBPbnFRZVJGTkFGUzIyRkE?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-20T14:18:55+00:00",
       "timeType": "published",
       "language": "zh",
       "scope": "china"
     },
     {
-      "id": "4628398b4198",
-      "title": "从偃师造人到机器人——跨越两千多年的机械智慧",
+      "id": "30cbe09919ec",
+      "title": "优必选发布 Thinker-RSI 框架，推动机器人持续学习与自我进化",
       "summary": "",
-      "source": "Sohu",
+      "source": "亿欧",
       "sourceFeed": "国内机器人产业",
       "sourceIcon": "controller",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWRLN2ZHRHRuaVNxYVI0cTYyazlBa3NVbExBc0o5Q3lyZUNLUkV2QktpanlBcGM1NnBPSnY3dDVKTGVRUDlWLXVLTEx3bXh1NGIxTHZTa3NQNVM3UHdDUlByMTY0ZXU0cmNYNEFtQzRpc3NlTGFxZXdKaUg1RGdTT2ozUEQxRUM3UFRrYg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rN2R6UGNQS2JZb05zZm8yVjJnLXlHLV9teFhQRk95cFFOWXg0RU9lbUhJeHM0elJhUkhyQUlXUHp4YkVOdUJRVjRuTTRHV0l6dkVvZ0ZwR241UQ?oc=5",
       "category": "robot",
       "tags": [
         "robot"
       ],
-      "publishedAt": "2026-12-20T04:25:59+00:00",
+      "publishedAt": "2026-12-20T12:37:16+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "9604e9de9737",
+      "title": "江西九江加快布局人形机器人和低空制造产业",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10UjB5RnF4UHc0bEU1X1NuTmh5T0RicVpCTk5yVnlNcWRnUjUzTGFKMUNCZHZjQ1A0ZXBmZlhsVm53bjlUQzNHc3lDSWNBVERNMlB6TXhaMzRuRi1MeWI0QUdWZjc1Wm9h?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-20T11:59:44+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "7fa3740029cb",
+      "title": "【视频】带激光雷达的MPV好开吗？魏牌高山8 HEV 实测来了",
+      "summary": "",
+      "source": "汽车之家",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rempkc1R2a1U0dFhZaG5UdGhKWjR1NjJ4UG1KUllxZnRSUmM2UEhrcHZFN1JNbUZDc3pETWx2SmJmMEZNX3owWGtfTFZTbGhNWHJwMFNuSldUejdsN3ZpcGpJdzR0eHBxS21B?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-20T10:08:21+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "b84928a3eee8",
+      "title": "“让AI为所有人服务”：世界人工智能合作组织助力全球南方共享机遇",
+      "summary": "",
+      "source": "ThePaper.cn",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxcWlfcTNTUHlkMnh5bHZOOG54ZTUtZERzVGs1dnRZYk9XaTQ4Wng0LUxobzhzaGsyWExvc2N4dXRLRnpnUzVTYkN4TkZVbnhVY2ladjhORWhFSHBtbVU1RQ?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-20T09:35:16+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "24c68f0b3ea1",
+      "title": "中国算力与大模型：差距拆解、追赶时间表与理性选型指南",
+      "summary": "",
+      "source": "CSDN",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XRzh1Tnh4Wm9nR3ZyNkpTd24xNm1YUk9ZMWhISWMzUDREWjdObGVISUNfaXNhd0RSbGxTWVZiZDVtNWU3Wk51NGI5dnVINmhYOXVfTUY1aGozNXBfeUlJ?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-20T09:28:29+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "b5a27bcc849f",
+      "title": "“天工大圣”机器人亮相 法国科技创业者：中国机器人代表着未来",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GeUdOdFgtbzd5SGM0VHlUUHZTMTJ1SnFFc1Jyay1lMTQxN1BCQU1RUEZLS0NrWTZHa29EczRGMG9DUVZNOGwxMnhhYndqVFNQeGxFOC15MkJXZEI2QmU3Sk5HaDNrTmxoUWJFWmFFQmJxM3p4Y3ZhMUhkMWFLQQ?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-20T08:16:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "926a57d35c9f",
+      "title": "中国机器人明年持证上岗意味着什么 社会配套体系初现轮廓",
+      "summary": "",
+      "source": "中华网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41anBOckw4MVhsTkY5ekg5WnREY0g5ZUk2d0g5NWZMallSMFlOT3NWTzd4T3Mwdk11WVpNbFhtbXJwTklVRmx4LUFzTlpzS0cxcTUzN1hBRldXUUFIS0prd1F5VmZXUXlwRnhjdjZjd0c?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-20T08:14:48+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "a473f8dedfdc",
+      "title": "人形机器人，距离真正“上岗”还有多远？｜科学家·马上回答",
+      "summary": "",
+      "source": "Sohu",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1hzVHhtV3pCaEVENlV5ZHhoOFdUUGJrbUlXYTQtZkc1Tnk3TzE2cXhqbFFTY1M5UFk0ZlNMakhUSDRHNzl5OVFlRzB5VC1NcHdzcjhQWEZrUkc2S3lJWGtFcURHbFEyZU5KSmgya1hZZVhDQ2hRY0ZWN0xCYno3UVphekZLUWtfZF9DUA?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-20T07:21:18+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "6cd9b07e964b",
+      "title": "【视频】华为乾崑智驾加896线激光雷达全系标配",
+      "summary": "",
+      "source": "汽车之家",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VSVdCTFV4R1JjRXA1ZWdsNV9VTm13Y2pCTDJLeGZmQzkwRk1PWGtBYXpMWm9SZ3VkbWNjZkpwdDZoVElCTThWXzlyYU1zNmcyR2ZBRmZiek10MTNCakp3eXlTUzBVUVU1RHVJ?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-20T06:58:58+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "3b3bc2c9131a",
+      "title": "从偃师造人到机器人——跨越两千多年的机械智慧",
+      "summary": "",
+      "source": "中华网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QLVQ5akZfbjdXMVVFYXlob01iR3VhMTFIYUNKdnpQc2EzMWxvYmFVeTFEWWFEbF9fd3VLaWxVYmNZTWRrREZWaUNaT29PRHFZRVlQdGtKNktOMFN6eHc?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-20T06:03:10+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "3b957dcde591",
+      "title": "中国机器人将采实名制 “一机一码”精准识别",
+      "summary": "",
+      "source": "万维读者网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pSkxWdjBQLVp0MGNWR0lfS1BqZ3M2REJZc3dZSTk2cjVFQkFDaXlqdlIwTXhUSXR4X1RBOHZWUDJYeHRLdmpLUnkxRHNUeUl5UjM3b1AzN2VtdjNjUUlrVVFUdlJjdw?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-20T04:41:11+00:00",
       "timeType": "published",
       "language": "zh",
       "scope": "china"
@@ -53,18 +257,35 @@
       "scope": "china"
     },
     {
-      "id": "b29f5394b870",
-      "title": "机器人“上班”了：北京欢乐谷把前沿科技搬进游园现场",
+      "id": "a164d8195f95",
+      "title": "凭高精超远距光纤激光雷达在陆海空天全域探测，镭神智能斩获“创客中国”全国总决赛二等奖",
       "summary": "",
-      "source": "中国新闻网",
-      "sourceFeed": "国内机器人产业",
-      "sourceIcon": "controller",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tU1loR3I2ZGc0T0o1dzJhU2NVM2Zrbl93S0VvLW1RYmVDQkJiYlRKQ2lKMFBkS3RfRlFkbTNmbE9KaVZZS1NIcUNiMm45Wi1CYVFpMm90WTJET1FObG1MNFBQOG9WVVhCSEtYODJFTk1YMXRvdkxpajJ3?oc=5",
+      "source": "Sohu",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEI0aHFWMGVwT0NtbFZQZ1FNRzBqM0RaSGNzODJZSG5KSmZwTDRVbTVEYUxFelFRbDdhNGVtMkluRWxGclQ4UVplZllvandGanNLb2FpTVFjb296U1lNMWl2cVJPbUdnWG13Wk8yMklTdVowYjhfQUJBV2dLbHRJc2J3WU9hRl82aUNlMQ?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-20T04:11:50+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "9c0d7e635bdd",
+      "title": "2026年中国自动驾驶行业发展研究报告：行业现状、商业化路径、趋势展望",
+      "summary": "",
+      "source": "电子工程专辑EE Times China",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KNzRVUHJTOU1yaHN1VVJDOWRyZFRPbDZoRGtvdktxQkVLdE1jZEZnclo5SWhXYUo5SWJlckkwQXpQNTEtbVpZMHlmdWp3aFlOdWZZ?oc=5",
       "category": "robot",
       "tags": [
         "robot"
       ],
-      "publishedAt": "2026-12-20T03:06:00+00:00",
+      "publishedAt": "2026-12-20T03:49:00+00:00",
       "timeType": "published",
       "language": "zh",
       "scope": "china"
@@ -82,7 +303,24 @@
         "robot",
         "ai"
       ],
-      "publishedAt": "2026-12-20T02:24:18+00:00",
+      "publishedAt": "2026-12-20T02:24:22+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "98b3800f57ad",
+      "title": "激光雷达下放，奇瑞多款新车公告，把油、混、电三条路都铺上了",
+      "summary": "",
+      "source": "汽车之家",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZdEQyNWZ3UGFTX29xcHU2anF4UzFjeE9TUFI1bDlZVTZlbGFGTXRQV0JUcFJTR2ZQTEVsYUxUYm9pRUNpcmpPczAyVkxVa3hfV3BfLUlUQzhJSk0?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-20T01:06:34+00:00",
       "timeType": "published",
       "language": "zh",
       "scope": "china"
@@ -105,40 +343,6 @@
       "scope": "china"
     },
     {
-      "id": "6abe3dd19865",
-      "title": "中国倡议成立的世界人工智能合作组织正式投入运作",
-      "summary": "",
-      "source": "8world",
-      "sourceFeed": "国内 AI 产业",
-      "sourceIcon": "microchip",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOXdCUFFaTUxrWjRGWElpbkJDNGRKNGhVY0xLSTJ3VGRsc0dkMmhFWnBreGlKSy1hQjBPckphOWZXbDVjUjIya2ZLcUxmcE90eWlUYzkzNC1xZU5pLTVQMVZtWE43dVdGSEd4WndVeU5UU3ZnZlY2Qk93Y2V3VGlGYTk0S2pNTmxPV0RSdUR1M2pGYXUzcFhMbmlVRFN4b3g3X3pDa2JPLW42NmZVT19MczZB?oc=5",
-      "category": "ai",
-      "tags": [
-        "ai"
-      ],
-      "publishedAt": "2026-12-20T00:38:10+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "98b3800f57ad",
-      "title": "激光雷达下放，奇瑞多款新车公告，把油、混、电三条路都铺上了",
-      "summary": "",
-      "source": "汽车之家",
-      "sourceFeed": "国内机器人技术",
-      "sourceIcon": "settings",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZdEQyNWZ3UGFTX29xcHU2anF4UzFjeE9TUFI1bDlZVTZlbGFGTXRQV0JUcFJTR2ZQTEVsYUxUYm9pRUNpcmpPczAyVkxVa3hfV3BfLUlUQzhJSk0?oc=5",
-      "category": "lidar",
-      "tags": [
-        "lidar"
-      ],
-      "publishedAt": "2026-12-20T00:07:13+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
       "id": "3992af126e13",
       "title": "九部门印发指南 人形机器人产业有了“标准路线图”",
       "summary": "",
@@ -151,57 +355,6 @@
         "robot"
       ],
       "publishedAt": "2026-12-19T23:10:00+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "9503a3a5450e",
-      "title": "人工智能冲击全球年轻人就业 马克龙呼吁企业继续招聘年轻人",
-      "summary": "",
-      "source": "RFI",
-      "sourceFeed": "国内 AI 产业",
-      "sourceIcon": "microchip",
-      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxObVFyemI2aVNhX2ZQNUROWFl3UlJReENwZG5TSWdLYUplWG4tbVJuWnlPSWZmZExtMUdWYmI1Z0RfRnRmQjFDbkZwSGxVbHEyMkNYVmF6WnRPczhvdU9pY0VyR3hXNURrbl95T2dMZlA5OUJWWGlmU1otYnJrUF9mWjV5TWFGcjB6dXljdmJEUzBsYUpEMm9Xa3RQNGQ4OGdqNWQ0X3lLaU9wRGpmUnRRWnV5MXJEMUhjSEJOdDBEdU1FMmstd1p4aHJPTnI0ckZMTTV1a3I0YUx6M0Z2R1NBR0ZselNxZ0FzV09iRWpITHhTaUgxX05hbUdONHR4UklVZnBTUHhjVnNUbGRXblpZNkNaTXllTTEyQm05aFhuSWZfdVlZMXZMV2kycGFlRlNHWS1aUmcyRlZOTDBETjhfS2l6Y0FUX3JIR1lyTnA0WTUxZmt4eE8yX2xENFNOSUhhY0FuakUwRXZ0YkhEWXpoLVBZWXl2ajRjWFAxMEg3VXEzYXZyTk94TTRlN1hrV18xdFQ1X3FwYkxSNmc2SGhOaGFaWWM?oc=5",
-      "category": "ai",
-      "tags": [
-        "ai"
-      ],
-      "publishedAt": "2026-12-19T21:30:09+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "42b23eef9eac",
-      "title": "国产算力再迎催化：新一代全国产超节点发布 运营商集采需求加速扩容",
-      "summary": "",
-      "source": "财联社",
-      "sourceFeed": "国内 AI 产业",
-      "sourceIcon": "microchip",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SN28xSWlhYVpfZ1BmeWZ2VUpvZEVqdzUtaXp6aDU2Q1dJQ19aRXU1b3E3MlgzUlhzMU1iZENGUHZRMzhXaVZubA?oc=5",
-      "category": "ai",
-      "tags": [
-        "ai"
-      ],
-      "publishedAt": "2026-12-19T18:35:30+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "f9c103bf9ffd",
-      "title": "肯尼亚外长穆达瓦迪：中国倡议成立的世界人工智能合作组织意义重大",
-      "summary": "",
-      "source": "上观新闻",
-      "sourceFeed": "国内 AI 产业",
-      "sourceIcon": "microchip",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xb1UzN3U0dGF3V085U21qbHBaRS1NMjd5MGQ1Vm40LXFLMWFjRjVZUF9CRXFkSkhPb2oxQjFYcWZLR1NxWjNBcHRrbmVHV1Q2ZzB4RW0xbEg3Y2lyV3c?oc=5",
-      "category": "ai",
-      "tags": [
-        "ai"
-      ],
-      "publishedAt": "2026-12-19T15:46:00+00:00",
       "timeType": "published",
       "language": "zh",
       "scope": "china"
@@ -224,86 +377,18 @@
       "scope": "china"
     },
     {
-      "id": "dac87002c85e",
-      "title": "打造迈向L4自动驾驶的超级计算平台，地平线公布最新技术进展",
-      "summary": "",
-      "source": "新浪网",
-      "sourceFeed": "国内机器人技术",
-      "sourceIcon": "settings",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFp0TmZ2aWZPQ0IwakpJNE9YVUE5Z3pMc2tfSUM0VlJlRHRSZzRMUy04MGtzdm1pQ3UwbXJzbGtQTFg4dDNOQUktV25LeURrMEMtRHpQaHpVYTZCUDI1WG1ZNThUSVZ0RjFSNXBYOWRhYzRLbjVsckozTVg3QlYtMjJHa0hNRDFrdWczU29R?oc=5",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-19T14:08:08+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "ff13eac1da12",
-      "title": "专访中国半导体投资联盟秘书长王艳辉：四川具备发展算力赛道的先天优势",
-      "summary": "",
-      "source": "四川新闻",
-      "sourceFeed": "国内 AI 产业",
-      "sourceIcon": "microchip",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02bDlLXzZSQXk4U2pJQkJ0TkVGTExwenprSEpfdW9xUTVTVHZ3aUdTZVdfa0VVenJESnpvMm5GUGI3eTJ3V0t5RUw1NGZUeVB1MjFMXzlfNUJOZVlia1lXLTlvZw?oc=5",
-      "category": "ai",
-      "tags": [
-        "ai"
-      ],
-      "publishedAt": "2026-12-19T13:18:43+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "6b89964ee77a",
-      "title": "中国机器人秀三周1080度空翻特技 刷新全球纪录",
-      "summary": "",
-      "source": "中华网",
-      "sourceFeed": "国内机器人产业",
-      "sourceIcon": "controller",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rTGp0dkU2dU9ucHBMQi04LXdyTEtjR3pzRVpJMThwd01ENlNaOEtyaVNUWGtfejhWM1FxZE13TE1QS1JzNUFiSWswQ0pkZFF4ZkVlbUxBd1ppbk9EYUN3SXM0N3ZyUXhPME5FVjFNSFI?oc=5",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-19T11:22:56+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "940d3192ceab",
-      "title": "吉利无人驾驶出租车Robotaxi来了，无方向盘无踏板，你敢坐吗？",
+      "id": "3a4950262814",
+      "title": "大众全新中型SUV将上市，续航520km配激光雷达，ID.ERA 5X来袭",
       "summary": "",
       "source": "汽车之家",
       "sourceFeed": "国内机器人技术",
       "sourceIcon": "settings",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hT2RMMWZCSG1nTE9YcDdpOGVXTHJsQU1qeC1oNU1IM2hfY1hPaElqeXNtZFgxWlRFMk9QV05CbXF6dGNjLV9yM05hME5rczNwc1RfS3lhbnY0TnJ6QWc?oc=5",
-      "category": "robot",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ma0ZCaGpaaWMxSXY5YmxnS0NjaFNfWDE1bTYyRzZkQWdJdTl0aGRfSlhOdk94a1kxajhRWTRWR0Y4NTMzcGRMeU9uc3hNd29QWm1Sd1pnNjd6eGtVZnc?oc=5",
+      "category": "lidar",
       "tags": [
-        "robot"
+        "lidar"
       ],
-      "publishedAt": "2026-12-19T09:38:23+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "96f90039ac0a",
-      "title": "学者共探人工智能释放中国-东盟蓝色经济合作潜力",
-      "summary": "",
-      "source": "中国新闻网",
-      "sourceFeed": "国内 AI 产业",
-      "sourceIcon": "microchip",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43S3Y0ZU5xY3MySWRpckg5Q1FkVS15NHhJYUFZMVI4S1FnTzNUZWd3dE5EclhnRDF1d0tHWE5BUFlEWE9fWWN1bnJubGN4ci00b0trTTF3blZKbFJQZEYxYVFOQV8wMDBTVDU4ak83bmJVQQ?oc=5",
-      "category": "ai",
-      "tags": [
-        "ai"
-      ],
-      "publishedAt": "2026-12-19T09:32:38+00:00",
+      "publishedAt": "2026-12-19T08:58:50+00:00",
       "timeType": "published",
       "language": "zh",
       "scope": "china"
@@ -360,41 +445,6 @@
       "scope": "china"
     },
     {
-      "id": "d833057bc07b",
-      "title": "易观分析：2026 中国具身智能行业应用年度报告",
-      "summary": "",
-      "source": "电子工程专辑EE Times China",
-      "sourceFeed": "国内机器人产业",
-      "sourceIcon": "controller",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qT0l4WTNkYXNnOFR0eVdlYVZQMlM4ZUJXU1BQSklqNVJ0OVBVcHU1YzhYbGFuRGRXS1RER3hMNGYwYnl5UHFUdkFWS3pMSmdDRTRV?oc=5",
-      "category": "robot",
-      "tags": [
-        "robot",
-        "ai"
-      ],
-      "publishedAt": "2026-12-19T03:17:00+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "0e1d78e3da04",
-      "title": "【视频】11万出头买带激光雷达的大众？ID. AURA L5这价真狠",
-      "summary": "",
-      "source": "汽车之家",
-      "sourceFeed": "国内机器人技术",
-      "sourceIcon": "settings",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nVE9jRWVzUWNtZjY3QjdjM1hzRE1ia3F2Rm1QUXN1cG9hRGRENWxIWjI4azZqNnZ1VXVudEZhcXRoTlBGWDQ3V0dhTUJRc3ExdmF4cE5PMTc2bk0?oc=5",
-      "category": "lidar",
-      "tags": [
-        "lidar"
-      ],
-      "publishedAt": "2026-12-19T03:06:41+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
       "id": "8d78685df478",
       "title": "智能驾驶（ADAS）",
       "summary": "",
@@ -407,23 +457,6 @@
         "robot"
       ],
       "publishedAt": "2026-12-19T02:06:14+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "7f814a418fa8",
-      "title": "直播｜2026南通水下机器人大赛",
-      "summary": "",
-      "source": "中国科技网",
-      "sourceFeed": "国内机器人产业",
-      "sourceIcon": "controller",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XYmNTQy1NNFRWQlg5aEVqdnMxbXVTQUI5eC1aYndOUHE0a1dfUmtwWlVtbHg3RW85RG9Ed054eWRpWWpNRE5jZnFhT2Fub1ZwQWRBQ1ZpcEpFV2s0a2RmWkJldUkzRjZDcmEwQm41MjA?oc=5",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-19T01:22:45+00:00",
       "timeType": "published",
       "language": "zh",
       "scope": "china"
@@ -446,157 +479,39 @@
       "scope": "china"
     },
     {
-      "id": "ceded8b2fa3f",
-      "title": "L2++「五冠王」文远知行：自动驾驶版的张雪机车，专治各种不服",
-      "summary": "",
-      "source": "汽车之家",
-      "sourceFeed": "国内机器人技术",
-      "sourceIcon": "settings",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EUkdudGR1LUwteTZfXzU1YlZNZnZwMnowa0huR04tdzFDbDlWU2lTNjFnM1p4ZC1wUFlqekVQd1d0WmE0ZmpGS3I5ZkZCQjIxV0lZMDdLaVhzcG5FSkE?oc=5",
+      "id": "effa8a280b5d",
+      "title": "Robotics & autonomy contractor for hire: GNSS-denied navigation, SLAM, state estimation, planning",
+      "summary": "I have over a decade of robotics experience across Defence, Nuclear and Agriculture, delivering field-ready robotic systems with companies in the UK, UAE and EU, and I’m now taking on contract work. I can help across the autonomy stack for your UAV, UGV or USV: GNSS-denied navigation and state estim",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/robotics-autonomy-contractor-for-hire-gnss-denied-navigation-slam-state-estimation-planning/61272",
       "category": "robot",
       "tags": [
-        "robot"
+        "robot",
+        "ai"
       ],
-      "publishedAt": "2026-12-18T18:09:03+00:00",
+      "publishedAt": "2026-12-20T11:08:13+00:00",
       "timeType": "published",
-      "language": "zh",
-      "scope": "china"
+      "language": "en",
+      "scope": "global"
     },
     {
-      "id": "645eb8dc7c25",
-      "title": "【视频】12万买激光雷达掀背轿跑？大众这次真狠",
-      "summary": "",
-      "source": "汽车之家",
-      "sourceFeed": "国内机器人技术",
-      "sourceIcon": "settings",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52QzZIQ1l5R1c1T1dqLTRGaEVXcWJQN3JkY2dLUV9pVDJidnpnenNEeGxWSWgxZnhmZ3drYzR1d0lLdGNRZFJXLTNLY1N4aVhBLWh5bnVzclp3VDJzTVE?oc=5",
-      "category": "lidar",
+      "id": "f435d1e4e9ee",
+      "title": "Preparing for Jazzy Sync 2026-12-21",
+      "summary": "We’re planning a Jazzy Jalisco sync this Monday Sun, Dec 20, 2026 4:00 PM UTC . There are currently 776 packages ready to sync and no regressions on Ubuntu Noble. If you find any other regression when testing, please report it upstream and leave a comment here so we can track it leading up to the sy",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/preparing-for-jazzy-sync-2026-12-21/61271",
+      "category": "ros2",
       "tags": [
-        "lidar"
+        "ros2"
       ],
-      "publishedAt": "2026-12-18T18:04:25+00:00",
+      "publishedAt": "2026-12-20T10:38:50+00:00",
       "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "546c8c7b0815",
-      "title": "小马智行与Verne扩大欧洲首个全无人Robotaxi 载客测试",
-      "summary": "",
-      "source": "盖世汽车",
-      "sourceFeed": "国内机器人技术",
-      "sourceIcon": "settings",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5yYUtkNnNHUWJWX3RaS1lTaGVkMDFHYTVobUJnd0kzUzRYU1lRaUR1VnlWZFRlTzZ6T01WU29pWEVPZDhsMG15MU9DMUdmSEFN?oc=5",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-18T13:56:00+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "20ff0cab9d4b",
-      "title": "中国人形机器人产业标准体系建设指南为何锚定近一两年目标？",
-      "summary": "",
-      "source": "www.hkcna.hk",
-      "sourceFeed": "国内机器人产业",
-      "sourceIcon": "controller",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84U3VHMXNvMWZTR0lMQVlnU2JDd21LYTRBNnlSUnlmeVYwd1VGYXh0Nkx5MlVqbkZFMEpTeHkyVTVBR0otaWtCekZ3TUxXZkxkWVJ0ZzAyb0ZUcjIzamNWeXNqQUVXeGY0aXVJTDFfYjNCemc?oc=5",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-18T12:47:00+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "e3b7417157ff",
-      "title": "九部门发布人形机器人产业标准体系建设指南",
-      "summary": "",
-      "source": "中国日报网",
-      "sourceFeed": "国内机器人产业",
-      "sourceIcon": "controller",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DOHNVVXExUHEyTGRILVB6MWJNaTItMzRUeUdwa1VFVFp6dXpnU0F0Yi1aWWt0NzRxU1BNTnBVeUdpM0twU0ZjM004dDlEeEsxU1B3aExtMUJEeUZCRzk4VGdwSUhIVmVHTVlLR1JhUTAxWEd5VG51UVJySXA?oc=5",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-18T10:39:23+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "33a66aa06d51",
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "summary": "",
-      "source": "量子位",
-      "sourceFeed": "量子位",
-      "sourceIcon": "qbitai",
-      "url": "https://www.qbitai.com/2026/12/517873.html",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-18T09:38:37+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "4d416806c633",
-      "title": "价格砍到六折！海外大厂抢着买中国机器人，真相却没那么光鲜",
-      "summary": "",
-      "source": "36氪出海",
-      "sourceFeed": "国内机器人产业",
-      "sourceIcon": "controller",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Bb0hjaEVTc2NzdFNnS19KRFJSVElEUmJOajJyV2lzUk5xc2JMR2tWWlcwYzNwejUyNkwwVVk1aFJlZm1IeXc?oc=5",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-18T09:31:54+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "92bedc1027bb",
-      "title": "吉利与千里科技推进L4自动驾驶，数百辆测试车开启城市道路测试",
-      "summary": "",
-      "source": "观察者网",
-      "sourceFeed": "国内机器人技术",
-      "sourceIcon": "settings",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9taGN1b0R3WDhGXzJiM0R1emhIUmRCNDdNMzY3Y3JuOENPNUMtSF9tVGN0UXZzR05LaXd6dF9uM1dqOXM2aDJSRHZJRm0tVGpFVXlXbzNhSjVTY0hqa0cweUt3?oc=5",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-18T09:31:00+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
-    },
-    {
-      "id": "298d1774649b",
-      "title": "引望双品牌战略：星驰专注辅助驾驶，乾崑驶向自动驾驶“无人区”_公司新闻_财经",
-      "summary": "",
-      "source": "证券之星",
-      "sourceFeed": "国内机器人技术",
-      "sourceIcon": "settings",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzZm5PYnA2dVFpazhQZzhySG5jTlgxQ1RYLUQwdml0cWRQSWNYY3lrRGVrZERlbGhkSFFlaUR6ZXBReVp0V0FrcEo3SUNrazZJS0VTb2pyOU1qUmdGSXZZVA?oc=5",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-18T08:50:19+00:00",
-      "timeType": "published",
-      "language": "zh",
-      "scope": "china"
+      "language": "en",
+      "scope": "global"
     },
     {
       "id": "20395c309f63",
@@ -628,94 +543,6 @@
         "robot"
       ],
       "publishedAt": "2026-12-18T20:44:04+00:00",
-      "timeType": "published",
-      "language": "en",
-      "scope": "global"
-    },
-    {
-      "id": "396edcbe8cb5",
-      "title": "gridbased_dmpc: grid-based distributed MPC for fleets of mobile robots (ROS 2 Jazzy, Gazebo Harmonic)",
-      "summary": "Hi everyone, I would like to share gridbased_dmpc , a ROS 2 package for the coordination of fleets of differential-drive robots in industrial environments, now ported from ROS 1 Noetic to ROS 2 Jazzy and Gazebo Harmonic. Repository: GitHub - antonelloventurino/gridbased_dmpc: A ROS and Gazebo simula",
-      "source": "ROS Discourse",
-      "sourceFeed": "ROS Discourse",
-      "sourceIcon": "ros",
-      "url": "https://discourse.openrobotics.org/t/gridbased-dmpc-grid-based-distributed-mpc-for-fleets-of-mobile-robots-ros-2-jazzy-gazebo-harmonic/61222",
-      "category": "ros2",
-      "tags": [
-        "robot",
-        "ros2",
-        "sensor"
-      ],
-      "publishedAt": "2026-12-18T16:43:28+00:00",
-      "timeType": "published",
-      "language": "en",
-      "scope": "global"
-    },
-    {
-      "id": "ddc09d3f8814",
-      "title": "ROS News for the Week of December 14th, 2026",
-      "summary": "ROS News for the Week of December 14th, 2026 The @mangdang Kickstarter for Mini Pupper 4 is now live, just in time for the holidays. This tiny but mighty robot has all the features of a full-size quadruped at a fraction of the price. If you would like to win one by simply posting about your project ",
-      "source": "ROS Discourse",
-      "sourceFeed": "ROS Discourse",
-      "sourceIcon": "ros",
-      "url": "https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-14th-2026/61219",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-18T16:42:51+00:00",
-      "timeType": "published",
-      "language": "en",
-      "scope": "global"
-    },
-    {
-      "id": "87d56641a857",
-      "title": "Rqt_bag comes back to life!",
-      "summary": "If you’ve tried rqt_bag in ROS 2 on anything at least a little bit serious, it is possible that you got quickly disappointed by the slowness and sluggishness of the user interface. Many of you have probably run away to Plotjuggler, Foxglove, Lichtblick or other bag explorers. Well, I’ve got great ne",
-      "source": "ROS Discourse",
-      "sourceFeed": "ROS Discourse",
-      "sourceIcon": "ros",
-      "url": "https://discourse.openrobotics.org/t/rqt-bag-comes-back-to-life/61212",
-      "category": "ros2",
-      "tags": [
-        "ros2"
-      ],
-      "publishedAt": "2026-12-18T16:08:28+00:00",
-      "timeType": "published",
-      "language": "en",
-      "scope": "global"
-    },
-    {
-      "id": "4c9b23570db5",
-      "title": "Three traffic gridlocks I found in a ROS 2 warehouse simulation",
-      "summary": "Hi everyone, I’m Arun. I built a small warehouse simulation in Isaac Sim 6.2 with ROS 2 Jazzy. A UR5 and a Franka load crates onto Nova Carters, forklifts move them onto pallets, and simulated pedestrians share the aisles. Short demos looked fine, but 20-minute runs exposed three traffic gridlocks. ",
-      "source": "ROS Discourse",
-      "sourceFeed": "ROS Discourse",
-      "sourceIcon": "ros",
-      "url": "https://discourse.openrobotics.org/t/three-traffic-gridlocks-i-found-in-a-ros-2-warehouse-simulation/61208",
-      "category": "ros2",
-      "tags": [
-        "ros2",
-        "sensor"
-      ],
-      "publishedAt": "2026-12-18T15:41:55+00:00",
-      "timeType": "published",
-      "language": "en",
-      "scope": "global"
-    },
-    {
-      "id": "589f49402c7f",
-      "title": "AI could spot early signs of Alzheimer’s in under a minute",
-      "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
-      "source": "ScienceDaily Robotics",
-      "sourceFeed": "ScienceDaily Robotics",
-      "sourceIcon": "science",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-      "category": "robot",
-      "tags": [
-        "robot"
-      ],
-      "publishedAt": "2026-12-18T12:53:19+00:00",
       "timeType": "published",
       "language": "en",
       "scope": "global"
@@ -753,14 +580,14 @@
       "icon": "connection"
     }
   ],
-  "total": 42,
-  "generatedAt": "2026-12-20T04:57:24.085286+00:00",
+  "total": 32,
+  "generatedAt": "2026-12-20T17:19:35.402154+00:00",
   "freshness": {
     "windowHours": 48,
     "updateIntervalHours": 12,
-    "sourceCount": 30,
-    "newestPublishedAt": "2026-12-20T04:47:35+00:00",
-    "oldestPublishedAt": "2026-12-18T12:53:19+00:00"
+    "sourceCount": 20,
+    "newestPublishedAt": "2026-12-20T13:01:25+00:00",
+    "oldestPublishedAt": "2026-12-18T20:44:04+00:00"
   },
   "audience": {
     "city": "合肥",
@@ -770,27 +597,27 @@
   "sourceHealth": [
     {
       "name": "合肥产业动态",
-      "count": 0,
-      "status": "empty"
+      "count": 2,
+      "status": "ok"
     },
     {
       "name": "国内机器人产业",
-      "count": 14,
+      "count": 13,
       "status": "ok"
     },
     {
       "name": "国内 AI 产业",
-      "count": 9,
+      "count": 4,
       "status": "ok"
     },
     {
       "name": "国内机器人技术",
-      "count": 12,
+      "count": 9,
       "status": "ok"
     },
     {
       "name": "ROS Discourse",
-      "count": 8,
+      "count": 3,
       "status": "ok"
     },
     {
@@ -820,8 +647,8 @@
     },
     {
       "name": "ScienceDaily Robotics",
-      "count": 1,
-      "status": "ok"
+      "count": 0,
+      "status": "empty"
     },
     {
       "name": "Google DeepMind",
@@ -835,8 +662,8 @@
     },
     {
       "name": "量子位",
-      "count": 1,
-      "status": "ok"
+      "count": 0,
+      "status": "empty"
     }
   ]
 }
