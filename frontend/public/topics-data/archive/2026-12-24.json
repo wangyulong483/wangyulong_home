@@ -1,0 +1,849 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "id": "0d009c85b971",
+      "title": "\"人工智能基础与应用”课程微证书项目上线安徽继续教育网络园区、安徽省终身教育学分银行",
+      "summary": "",
+      "source": "安徽继续教育在线",
+      "sourceFeed": "合肥产业动态",
+      "sourceIcon": "location",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YZGZfV2xOZW5wQmZwajdzTXJrSXo2YXhabTd5cUlzY21JSzk2YXotcTBlTjk3bmZGRlhEc2NFaE5EcDlNOE1DMVU0LXN6UHdDZnVBS0h3?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T08:14:58+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "hefei"
+    },
+    {
+      "id": "11369a3cb2f8",
+      "title": "从算力竞速到场景落地 中国大模型如何实现长期发展？",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qZ1phOG9VNTY1M3ZzMk1RbzFGd3F3c0RKZ0dfa1pValZ2Mnp3NklySy1LeUkyTzA0dW1VQVJPS3A4dVdEaWVqcngwTHdjYnVNZnhSMGU4SnJBaW5LUkdib20tdG10MHFqZ3RTYzNfRDY5X29TLWoxUnNwQTRRdw?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T14:24:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "6882683615c1",
+      "title": "具身智能已经跨过产业分水岭：第五届中国机器人产业大会开幕",
+      "summary": "",
+      "source": "飞象网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IeUNCeHRRNUt0WjFyMW9hLUF1Q1lFN2NhcmtYUkszMUJ1ZnhlYUo3WFF3TjhMdE1CTjhLNVY0ZGRza3BfbVcxYWx5MmZkSE10ZEJnVmFjQWNJQ2Zyb0s4?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot",
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T14:18:05+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "e7e636e0dace",
+      "title": "【实探】第三届中国具身智能与人形机器人创新峰会：供应链加速重构，商业化直面复购考验",
+      "summary": "",
+      "source": "搜狐网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRlpHNWRObDV3VElzWU5iNU05TlhPSnNWblZtdzVqYmtRc2UtcjNsLU90aEl5Qi1fcGtHSkphbnNrNUhaRm5MbzlxdGVzSElVVm5fRm9hQzlXaFFjaEhfOUJHQXdjZ3hPcFRiX1oyM3JieUlQbmpfNzB4c3Fmd1ZfSkZnd2prRXJXS05SYQ?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot",
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T12:53:32+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "6776c9619119",
+      "title": "河南郑州：机器人全产业链加速成型",
+      "summary": "",
+      "source": "中国经济网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05QkJycGRSSE5ILTM0MHBTVEhlbld0XzE1WFFkMThvY3FkNXo0UFJwTXl5RDlmQmFuYm5wUnpxdUFnQnFpQS0xbjJKWDNqVGVNMWZUUFF6WHl3ZVBoTmg1OVZ5Tkx5MGZXUGdsdnZYdw?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T11:56:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "daa9eb7da6a1",
+      "title": "（经济观察）中国割草机器人“种草”全球 智能技术助企业出海",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VRDg0SHFSb0k4SnhFY3dObzVQdmVZSGJGdkNkMGswYTAwMm5PT0ZkSkZEQ2s5RFZ1bTEyMTVKcWxYakZ5b0JfcmpjV0lYbks0RDNxd1pYRkM0Z2xaWWtqc2pXckF6dy1O?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T11:54:18+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "e38c86d8c2d3",
+      "title": "品高股份荣登亿欧“2026中国AI算力高影响力服务商TOP10”",
+      "summary": "",
+      "source": "证券之星",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EMkNsczNNT0ZzY2RNRmtQYTg2dzBNdDJfRTdxVFBBcXJsMHUyRWtvYWpzU1lSVF9pSmVIamEzdy1iVE5LR1ZGOXpfbUM2bU5zUmxkZUg0NVJwT21Sc25kNw?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T11:51:20+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "d2c84279a3da",
+      "title": "机器人公司也想成为泡泡玛特",
+      "summary": "",
+      "source": "中国经营网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42bkRla3hpN0xOc0FBeUZyTXpKR205YzlNV2JQNU9kNlJCVFVyTFFZdnA0S1hVNE5CUXRoUGlVMUxBLWJuVDNCMHQ3ZThTcmZzLVU5YkpIOHQ3M09HWV81ejFB?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T10:59:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "69793833cf58",
+      "title": "中国农业大学农经AI智能体1.0正式发布 探索人工智能赋能农林经济管理学科建设新路径",
+      "summary": "",
+      "source": "中国农业大学新闻网",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zZlVtSHZwWUR6WGlBSU1Uc1VpMDBBQ08wREJkb2toQnNGd0ZobDc0enBFOHRIcXUzMzI0LVNXRXdHSGNMMmc0THp0MGRRZjkwWWRjRzhGdWNoYU1WZk5tRkFTQTF1ek01aHd3bE9XR1RLaVd0YTFZ?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T08:49:47+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "bdb7092dcd4d",
+      "title": "右舵版下线、新增落地城市，中国自动驾驶企业海外版图加速扩容",
+      "summary": "",
+      "source": "北京日报",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZFRjTjl5V1hEcGZSTENxOXdxdkdHeVIxSnh6ck80VW84M3VPLW1RdVM3clhKcU8wYkF1X3JpZWtQclctQXB0ZEtvdzM0b1puUHUxejRnc3Z6QW04MzZCM1NtVUZqNzFvRDFEUVZ1SEFjdHBEUnk2M1BvdnJoT0s3cQ?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T08:42:16+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "a2abed5a6690",
+      "title": "山东即墨：机器人竞赛点亮科技梦想- 中国日报网",
+      "summary": "",
+      "source": "China Daily",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FRnFhRVEyNmZXVmQ1TExlRGo2dVpvVmtTbXg1VTlDS2NfaEp1Y19YVmwzVGxCYVVVUzVPYUQ4ekhvWlZvcUFUM2xLTVFUdnJmZGJvd1Q0d0VXMUJWTUhrQTlxSE9FTENTV21LREVybW00cUdRNEdLaFFCeWc?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T08:37:35+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "d2503b3f4654",
+      "title": "2026中国人工智能学会青年科学家大会召开",
+      "summary": "",
+      "source": "科学网",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VU2ozQnhrTjNXYk5Lc0Y0c2prR3JIckQ3aDE2MjdpWjU0djlPTk5jY0xiUTllTVNtWl9fa1cyN1I5MzhFcm05N2lCWmtZeXRhdWlhMmZBcmZnZnB3Qm9fRFdJMzNKUElpNVU1eXNHOXFIb1JYcVE3ekdobGFvQQ?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T08:22:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "f4804a578bcd",
+      "title": "文远知行Robotaxi首入伦敦市场，拿下中国自动驾驶企业最广测试范围",
+      "summary": "",
+      "source": "驱动中国",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xT1dmSm9CV2xoendKazBSaWVzQ0hsQ09DTFlSUHpQNkNybW5jQjk5by01dlhUUkJFSEg1N3dnc241aFJkbElzVmllNVJWZDdmRmc?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T07:31:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "a09c45ba6a46",
+      "title": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技",
+      "summary": "",
+      "source": "新浪新闻_手机新浪网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oV1ZkM1Q3MFhiWWV2UUF0M1VaVkFQbUVlci1pSGs4eUVzdlpBUl8wd2lNMURYQTZEVVFvUVBwdWxleFlPWTZIczhiSUF4MEJBaW5HcE9JS2NXNmFURlhmTWtLUjEtTzZzS1RUdWlhbl9xT3dvTGc?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot",
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T06:57:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "e5b5caab4a5a",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "source": "量子位",
+      "sourceFeed": "量子位",
+      "sourceIcon": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T06:35:16+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "649958e36dac",
+      "title": "17:23:51【具身智能峰会聚焦量产，机器人ETF易方达（159530）布局产业链机遇】",
+      "summary": "",
+      "source": "财联社",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBRQVhTN29sR0ZIc1VsMmpCMDV1ODQ5enBGc05DSVN6cWxFOGU2OVNOQVV1cEcxaS1RbWNMdU1ra3dJR3A4WU95eQ?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot",
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T05:37:46+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "d06c58ed22ce",
+      "title": "2026太原市“人工智能+”产业生态大会暨项目合作推进会举行",
+      "summary": "",
+      "source": "中国科技网",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPR25vc0syX3NaZXVzbVc2ZjJrSmtzRFNOTGYyMjN4OG1VTjh6elVhVlFUSjF5QWtsdGZwMUw5U3ZkSlBJQl8yYTRtV296QXphVlBFN3FCMkw5V09WU0pYZzl5dG5IN2twSUsyUkZMY00?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T04:44:42+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "0b140299aa19",
+      "title": "心言集团入选“2026中国具身智能产业新锐榜”，用陪伴为科技注入温度",
+      "summary": "",
+      "source": "中国经营网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCTWF6Q2E0U19VUXBrTmRnbF9ndFVJM1RqaXVyMmdfTE9YZGJkSDBnZGl4amE3YTdENVZkeVFIc0MxYnl3Q2FCRUVITHc1ZENRLUplS3pLSEoyMkMyY19EQ3gzcw?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot",
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T03:59:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "36e0ad6b7500",
+      "title": "自动驾驶汽车产业发展研讨会在京成功召开",
+      "summary": "",
+      "source": "汽车之家",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55bmE3d0k4VmhJM2NXS0JXS3ZkNUtuTi0taGF6aW9EQXhmc3FOVm5rQjFObkdpSFNpdWo1eUJvdHVaX09UYXdKWm1JQnRXaFBNVzFCWUFGWnU0U0U?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T03:43:57+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "226f4b5f16e2",
+      "title": "“中国方案”为人形机器人发展打样",
+      "summary": "",
+      "source": "新浪军事",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xTVRBVXBXakJpdTRzUVowNmtTUkpxMDkxa052YTZMZVpVUWdPYTJrcjUydTBLeU1sNzZnRi10QzdxREZXMVNFQTZQVFZQNU9zMWoydTAzWVNFTklGWmFHSjNUTVA2WjNnTzlSYkFqSW82N3M?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T03:32:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "49dd2d451d0e",
+      "title": "关注机器人ETF汇添富（159213），市场延续分歧，机器人赛道短线拉升",
+      "summary": "",
+      "source": "21财经",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaHJTX2wxY2UzM2VGUVJCQnl2Z0YwMzVrUXVLbGFqOEY2RHBCa25JbzExQmJqQVpCdjM3Q1M0NnVMcjlaWTZjNjdJSTZkcHIzVjZPaUlld3MzdU5abTJQSTJJdERpNnRLczlzbUl4R29WM1NGd0RjWTNTQmdiQ3FzUk1TbVVKT09aMl9lVg?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T03:21:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "a3bd64eedcc0",
+      "title": "央视《经济半小时》聚焦威海丨产业活力看中国：具身智能开拓产业蓝海",
+      "summary": "",
+      "source": "威海新闻网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uampMQTBuRmhmQ2hUdV9Pel96NzhJNWdoZXZCTUJUbDRKVWtKd0ItVS1KeGI1M3Zid3E1elJZT2pCRzk4ZXhVelZ5T0wwSVhkbkNVaGRYbFBwTncyV3MyWGJDN09YWjJCRHJfTVRhYw?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot",
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T03:16:46+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "50d95f4db0a6",
+      "title": "第五届中国机器人产业大会在深圳举行，机器人ETF天弘（159770）昨日申购达900万份",
+      "summary": "",
+      "source": "搜狐网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeTVIdUFlM3BpTnZVVkYxOUFSUkNOSDJGbU1VTVNGTm1JSUQyV0hDUXhweXdaX3BSQ19pNDVidVlDaFFIY2Vad2JhcWFmQWkwYWxEaXo4OEI0WUV1dE8tbURzQ0VwY1Z4bnctVU1NTTdFSDBWRkZBeGF1bFp5V0JqVXpPMWp1Tmt3dTBqZQ?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T03:08:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "d823eb0f0a49",
+      "title": "中国蓝观察丨国产大模型“集体上新 ”关键一跃能否“跳龙门”？",
+      "summary": "",
+      "source": "新蓝网",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wb0pjTHV4dm0xUHQ1Q3lCNkdqMndELWJEQzh4SHhSVmpiazVPTXNpNnlHbklwSTVBT0gya1lzME5lYVhYMjcxNGZzRDZKVFU?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T03:06:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "0c0e9249491e",
+      "title": "《全球机器人行为规范与AI伦理法律实施监测报告（2026—2027）》在京发布",
+      "summary": "",
+      "source": "数字中国建设峰会",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SZUJUU1JyTVdTZFFWanJfLWpyYzhPM1lTOTZmN0xBU0xFVjZoSF92LUdqdnpxWmt5bkl1TDZyYktrb3J3WEZnaXRJMFpKYVFiWVdtR3IzbWI1OXBFYlR5dUdCZ1BWZE13N0loVEE2ODNnQnR1THc?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T01:41:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "2866da2a89f0",
+      "title": "[人民日报]马怀德：促进人工智能与人文社会科学双向赋能",
+      "summary": "",
+      "source": "人大新闻网",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UTnZPZXBnV2xId1BRbUpzWnpuTW1mTUhZTXpOWk5JaUJPN0RjeS1MbVhLWGJlclZqSFdwOEVwQ2dHWGpidFJheWFtWW5aR3dwWFp3YXFQaEtqRWI4?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T01:15:20+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "618ca0fe232e",
+      "title": "【视频】21.98万起带激光雷达，实拍银河战舰700",
+      "summary": "",
+      "source": "汽车之家",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkQTZ1M0ZBMXpheGNWQ1dZa3UzTWJDWVFRUTAwNk92N2JLRlJhYW9uVnNYb3NpeGtFTVM1cW8wZXB2aTRMd3U0OTBSQ0hMMDRKR0tKcDZXcGZFRjA?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-22T23:59:13+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "0c1b441657c2",
+      "title": "自动驾驶汽车产业发展联席会正式成立",
+      "summary": "",
+      "source": "36Kr",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kcWNka2lUWHR6TVBVRXBVaDN0NEI4MVhmMXZ3a0lxUjBCRHF2ZUJ2QXJXbHRnNWtyVnhqQmxfeHpHNWRSTy1tdUJZcWhGcXBkRUZOZGxYMmNGanVrVmh6Rg?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-22T23:55:15+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "bb0cd457dab6",
+      "title": "[记者24时] 中国自动驾驶疾驰，韩国如今才刚刚启动",
+      "summary": "",
+      "source": "매일경제",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYX1hzXzhaSWZmdTlUbExNanljOEVFNWFleGd3WXFIS0xPTlRvaUxmLUpGLV93UHVoUzdnOUsxWnl5LUN2dWhFeVB2TWNXRUpwMFNMc1V3?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-22T08:23:42+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "3146e76b61b9",
+      "title": "重卡跑高速轻卡进厂门，自动驾驶货运终于接上了“最后一段”|中国外运|绿运通|自动驾驶_新浪新闻",
+      "summary": "",
+      "source": "手机新浪网",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9CcW9JRHdwXzkxLXAtQUpSaU5ucDU3Um5RN3J1Wk1aVURkYURHRFpoVkRlRlNUWUFualVhbjU1Tlc1WVdTaEdhRGRKWEpSbHZ3SU1GTmJKNjR1Qk5aajBhS19ETQ?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-22T07:16:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "757bd6a98d34",
+      "title": "小马智行携手中国外运将开启京津路线“重卡+轻卡”自动驾驶协同货运",
+      "summary": "",
+      "source": "中国商用汽车网",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3VjFaREc5T3hoRWFNN1g1emtyZjhGX0xaekF6dFNEN21SOGlaeXhBZXl0UmhCeE9SbW02akpGZ1draldZSUpBb1ZoM0xqaWFxQmVLV1hfaWpfdzF4SzNaeA?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-22T02:35:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "b3e1449b7180",
+      "title": "汇聚青年智慧 共探智能前沿 2026中国人工智能学会青年科学家大会举行",
+      "summary": "",
+      "source": "华南理工大学新闻网",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13bDVUMjg2dXV0cnZ1cGZkb0ZHaEQ2ZHdJdnRtMnpxYmRoVy1QbWNDbmc4NTMtOVdUM05teTVxbFd6LUtaWldlVUFJMzE3VlFmVG1vUnZMMW90Q1dhWGhDcmRzYw?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-22T02:10:24+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "afc0797f96e6",
+      "title": "Risk-based maintenance prediction using enriched digital twins: PUNDIT project demo – January 11, 2027",
+      "summary": "I hope this demo is of interest for some of you: it will showcase research and development achievements in AI-driven anomaly detection , predictive risk assessment, and risk-based maintenance. In particular, it will demonstrate how sensor technologies, digital twins, ROS 2 middleware, and intelligen",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/risk-based-maintenance-prediction-using-enriched-digital-twins-pundit-project-demo-january-11-2027/61381",
+      "category": "ros2",
+      "tags": [
+        "ros2",
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T15:51:47+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "778e2b0d87fc",
+      "title": "The Top 5 Robotics Stories of 2026",
+      "summary": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amount of money being bet on robots solving all sorts of problems that arguably robots don’t need to be (",
+      "source": "IEEE Spectrum Robotics",
+      "sourceFeed": "IEEE Spectrum Robotics",
+      "sourceIcon": "ieee",
+      "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T15:00:02+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "13b857744e03",
+      "title": "Mini Pupper 4 on an obstacle course: Nav2 reports \"goal reached\" too early",
+      "summary": "Hi everyone, We’ve been getting our small quadruped, Mini Pupper 4, to navigate a mini obstacle course with a little staircase, using a 2D lidar, slam_toolbox and Nav2 ( more about it here ). One problem we kept running into is Nav2 reporting “goal reached” prematurely while the robot is still stuck",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/mini-pupper-4-on-an-obstacle-course-nav2-reports-goal-reached-too-early/61373",
+      "category": "ros2",
+      "tags": [
+        "robot",
+        "lidar",
+        "ros2",
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T05:34:10+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "c43fb77dad0f",
+      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+      "summary": "arXiv:2612.35592v1 Announce Type: new \nAbstract: We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings",
+      "source": "arXiv CS.RO",
+      "sourceFeed": "arXiv CS.RO",
+      "sourceIcon": "arxiv",
+      "url": "https://arxiv.org/abs/2612.35592",
+      "category": "robot",
+      "tags": [
+        "robot",
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "afd62ee9e23b",
+      "title": "Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution",
+      "summary": "arXiv:2612.35640v1 Announce Type: new \nAbstract: Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands step-by-step, unable to respond to obstacles appearing during execution. This problem is amplified in mo",
+      "source": "arXiv CS.RO",
+      "sourceFeed": "arXiv CS.RO",
+      "sourceIcon": "arxiv",
+      "url": "https://arxiv.org/abs/2612.35640",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "9e745217752f",
+      "title": "Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification",
+      "summary": "arXiv:2612.35689v1 Announce Type: new \nAbstract: Force-torque (FT) sensing is critical for precise, contact-rich robotic applications. Six-axis FT sensors are commonly attached to the wrist of robot manipulators to measure the external wrenches acting on the robot end-effector. However, FT sensors e",
+      "source": "arXiv CS.RO",
+      "sourceFeed": "arXiv CS.RO",
+      "sourceIcon": "arxiv",
+      "url": "https://arxiv.org/abs/2612.35689",
+      "category": "robot",
+      "tags": [
+        "sensor",
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "f36276744638",
+      "title": "Development and Field Evaluation of a Single-Antenna RTK-GNSS Navigation System for an Over-the-Row UGV in Cotton Fields",
+      "summary": "arXiv:2612.35759v1 Announce Type: new \nAbstract: Preharvest plastic contamination in cotton fields creates a need for autonomous ground vehicles capable of navigating crop rows and supporting robotic retrieval. This study developed and field-evaluated a single-antenna real-time kinematic global navi",
+      "source": "arXiv CS.RO",
+      "sourceFeed": "arXiv CS.RO",
+      "sourceIcon": "arxiv",
+      "url": "https://arxiv.org/abs/2612.35759",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "bcd3b6ab7ab5",
+      "title": "Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents",
+      "summary": "arXiv:2612.35882v1 Announce Type: new \nAbstract: Infant contingency learning environments typically use tangible interactive tools that offer a single reward. Aerial robots, capable of dynamic three-dimensional motion, offer the potential for more dynamic, targeted rewards. This paper presents the d",
+      "source": "arXiv CS.RO",
+      "sourceFeed": "arXiv CS.RO",
+      "sourceIcon": "arxiv",
+      "url": "https://arxiv.org/abs/2612.35882",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T05:00:00+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "16ec7abce4d7",
+      "title": "This Week at Open Robotics Headquarters (2026-12-22)",
+      "summary": "They tell us we’re in the holiday season, but no one told our inboxes and calendars, which are as full as ever. It doesn’t help that each of us participated in a difference conference in the past couple of weeks, leading to a lot of post-event follow-ups. Not all of them will pan out, but a lot of t",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/this-week-at-open-robotics-headquarters-2026-12-22/61370",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-23T01:02:52+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "6e6587188b3d",
+      "title": "Buildfarm Wrapped 2026: a year of ROS 2 and Gazebo buildfarm issues",
+      "summary": "Hi everyone! To close out the year, we put together a “Wrapped”-style recap of the issues tracked by the ROS 2 and Gazebo buildfarm in 2026: what came in, what got fixed, and where the regressions showed up. There are two short videos, one per project: ROS 2 edition drive.google.com Buildfarm Wrappe",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/buildfarm-wrapped-2026-a-year-of-ros-2-and-gazebo-buildfarm-issues/61365",
+      "category": "ros2",
+      "tags": [
+        "ros2"
+      ],
+      "publishedAt": "2026-12-22T20:34:05+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    }
+  ],
+  "categories": [
+    {
+      "key": "ros2",
+      "label": "ROS2",
+      "icon": "settings"
+    },
+    {
+      "key": "robot",
+      "label": "机器人",
+      "icon": "controller"
+    },
+    {
+      "key": "lidar",
+      "label": "激光雷达",
+      "icon": "target"
+    },
+    {
+      "key": "camera",
+      "label": "深度相机",
+      "icon": "camera"
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "icon": "microchip"
+    },
+    {
+      "key": "sensor",
+      "label": "传感器",
+      "icon": "connection"
+    }
+  ],
+  "total": 42,
+  "generatedAt": "2026-12-23T18:58:56.029617+00:00",
+  "freshness": {
+    "windowHours": 48,
+    "updateIntervalHours": 12,
+    "sourceCount": 31,
+    "newestPublishedAt": "2026-12-23T08:14:58+00:00",
+    "oldestPublishedAt": "2026-12-22T20:34:05+00:00"
+  },
+  "audience": {
+    "city": "合肥",
+    "country": "中国",
+    "language": "zh-CN"
+  },
+  "sourceHealth": [
+    {
+      "name": "合肥产业动态",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "name": "国内机器人产业",
+      "count": 14,
+      "status": "ok"
+    },
+    {
+      "name": "国内 AI 产业",
+      "count": 10,
+      "status": "ok"
+    },
+    {
+      "name": "国内机器人技术",
+      "count": 11,
+      "status": "ok"
+    },
+    {
+      "name": "ROS Discourse",
+      "count": 14,
+      "status": "ok"
+    },
+    {
+      "name": "IEEE Spectrum Robotics",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "name": "The Robot Report",
+      "count": 0,
+      "status": "empty"
+    },
+    {
+      "name": "arXiv CS.RO",
+      "count": 15,
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch Robotics",
+      "count": 0,
+      "status": "empty"
+    },
+    {
+      "name": "MIT Robotics",
+      "count": 0,
+      "status": "empty"
+    },
+    {
+      "name": "ScienceDaily Robotics",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 0,
+      "status": "empty"
+    },
+    {
+      "name": "机器之心",
+      "count": 0,
+      "status": "empty"
+    },
+    {
+      "name": "量子位",
+      "count": 1,
+      "status": "ok"
+    }
+  ]
+}
