@@ -1,0 +1,823 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "id": "50c36a831163",
+      "title": "安徽信息工程学院获授“物理实验与人工智能交叉融合协同创新试点校”",
+      "summary": "",
+      "source": "新浪网",
+      "sourceFeed": "合肥产业动态",
+      "sourceIcon": "location",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5haW5LelNOTXZLRkJDX2VYaHc1NFpTSmRTLWpsZ2lLRERBS094WHlfZExyY0M1N081TlBrVTJhX2p2cGZScEZWMUNxU1JQbU1Pd0NGWkdWZ3N1XzRGUXNNQ0hlVlp3UE0zQTNjeGF1VlEtTHYxU2xyaW93V184dw?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-31T06:53:11+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "hefei"
+    },
+    {
+      "id": "ddd538c94577",
+      "title": "皖芯聚智！城市算力运营中心（合肥）正式揭牌",
+      "summary": "",
+      "source": "人民网－安徽频道",
+      "sourceFeed": "合肥产业动态",
+      "sourceIcon": "location",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSa3B1MlF1ZjAyVTZVMDRhQTdoTG1RZzZPOU95VS15aVF2NXJ1djVkWllyc2NHd1NkX1FKcmtwLTNpVDZzS0J4YmpCX2ZLSkF1OGxEYi1Md0tOUWtaUkxDSy1qM0xNLW53c1E?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-30T09:28:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "hefei"
+    },
+    {
+      "id": "d3ca41f12c38",
+      "title": "美国学霸Model3与896线激光雷达尚界Z7上海同路线智驾对决",
+      "summary": "",
+      "source": "新浪网",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Yd3dFNzUxVUxpdlY0aEsxNzd0OFNoaW8xWjF1YTV6MkswUnQ5OEVBUmZFS01QejZJNy05dUZ3LUVkUVFxTUZGXzd6UFE4QjcxYnMxYm1rSVhvX0dhS2VaM2FvUEJKVk5JbWJ2Z3hUZ293LXM?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-31T18:38:03+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "6e1847187e54",
+      "title": "极智嘉中国区服务中心落地苏州 创新机器人备件流动服务",
+      "summary": "",
+      "source": "东方财富",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xVUNtekMzQUdhN1JGQTM1RVlLb182SVgwaVZUdlFuTlFDSlVTbG1SWE1LcGwtSExFb01aUkFnbUs0X0ZhVXlWV1UyWG02MmhIU0RyUEdrWHBfNXlCSWFCdV92TUNMUQ?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T14:23:55+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "c13edeedf49a",
+      "title": "【视频】双腔空悬、后轮转向、激光雷达……你跟我说这车加92？",
+      "summary": "",
+      "source": "汽车之家",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Ub3N5cFFDY3Jhb2lyMDIyV2tCdWNSNEZkMzlFTWhQbkJLMUZzLVdnN3RoMDVmRGdiLXRCeS1BOEZPbXFkbWJkSkZ2NTE3Nk1aSV90NjNzczEwazgwcFYzMzZYR2pQSTV2Yjdn?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-31T13:03:54+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "b694356c3d79",
+      "title": "中国割草机器人正在满世界“种草”",
+      "summary": "",
+      "source": "www.fsonline.com.cn",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRU0tdkdRb2VBQy1teUk4U09vRmY5ZEpueF8wR1lQSUtMYWc1ZlZaUFNHRDlXOWlGM19sNHp2SFNKLUMzZFlGMFhuZlRhMG15bHl4Mm9pTHVZTGNDaWJBYjRjRjFGWWh3Xy1PUG5ZWjZTSUVUUndQU3JuZ19SenQzc2lNNzRnYjFi?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T11:16:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "498b61767634",
+      "title": "中国电信8192张昇腾芯片训练285B大模型开源",
+      "summary": "",
+      "source": "新浪网",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxLTVoTTNFRWdOemJobUp1THVaN3hjNVEzWENRWWJfVGRiWlIzSjZwNW1EV2hTM1NhR2FXdTdCU2FQSDBYMzN6TUJoUzg3eW4xR18yZllDcmEzQm5lODVUTHkyZ243YmdtSWlkcUNIRTV0c2JrT3ZOeFpGTU03UQ?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-31T09:43:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "53ff06a94a35",
+      "title": "北外举办第二届人工智能时代中国外语与教育创新研究论坛",
+      "summary": "",
+      "source": "北外新闻网",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mLXM3bXJJR1Z6ZFdGVS1oMXJOOV9ndTNqNVFyemQyODQ2c3JxSlZHZXVseXN6dzhjM1lpbGQ5X090RmljYzJVTW56M0lHQ3pvbkE?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-31T08:52:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "6beb8b5909b6",
+      "title": "禾赛：激光雷达累计交付破500万台刷新行业纪录，每8秒下线一台",
+      "summary": "",
+      "source": "凤凰网科技",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IdGhuQTM2WFozamdzODFKX09QdTk5NW44OC1LWFFla1Vwc0MzSFczZnpFaFBzdU82dzE0cEd1a3QzSXJqeEthY2FDclk?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-31T08:47:30+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "62003dbc6780",
+      "title": "禾赛第500万台激光雷达下线，每10秒产一台",
+      "summary": "",
+      "source": "汽车之家",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3QjhtRGZaWElnaFoxR1JhbV9DbHRjTjdqbkdPdzl5RXhjSWZ2Mlk4enVkV09MczFpTTRUV1d4NHhTemUtcTRFTm9TaVdlb1QzcV85THg2X0htZGM?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-31T08:09:10+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "127c96eeb101",
+      "title": "禾赛科技第500 万台激光雷达量产下线",
+      "summary": "",
+      "source": "盖世汽车",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GYXVRSm40clJVU3dnak1TeTZFXzljWU1ueUxBbVdQMy0tcEpEYTBDVXZscFZudWJTMzJ1dTQ2a0g4LVdZMVJwdXlvTi1tcm5f?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-31T07:48:26+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "2388482fbac9",
+      "title": "中国“人形机器人”走进欧洲汽车工厂（一线探访）",
+      "summary": "",
+      "source": "凤凰网财经",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41a1lBVE9NbEpfbGJNakhYQ2F0c3ZDR3pFNVdzWlBTbnVnQUFscEFrZ2l2NmtWal9lWHVGT0NxVnJqWVlYdEE4UEtzTEpvM1pO?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T07:07:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "1d6f0f4c2591",
+      "title": "奇瑞QQ5量产版实车曝光，激光雷达配悬浮大屏",
+      "summary": "",
+      "source": "汽车之家",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vaTJuRmpPUWhfMFJOMFpRYXFDMzJJZXpuVkJIdDJiNlgzMFZJeFdWR3RieFl6bnJ0cDBIdEEyRFd1MS0yZGNhNHhhVEZPNThPeVA3cTBVOGU5NGM?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-31T06:58:51+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "17867076740a",
+      "title": "我国人形机器人出货量占全球超九成！机器人ETF华夏（562500）聚焦赛道机遇",
+      "summary": "",
+      "source": "搜狐网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFhXLVRodXNMWDFrdmdOdnNLamRZTEY4bUhkcGtRX3hYem4yZ3NBclV3c0FwNllSWEh0OENiWmxfWUdOb3RBaTg5RXg1RmlwdTcxXzNHUVpJQllKdE90QzBidV9HSUtMMGNMUTYwSi1LLXdpSW5hbEdqOFBidUFGd2ZOc1hvT3lX?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T06:48:47+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "bd96ea9e83a7",
+      "title": "中国机器人产业进入技术涌现应用铺开的新阶段 2026-12-31 14:10:06",
+      "summary": "",
+      "source": "经济形势报告网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12aUhqQkdKV3FSLUxVNVd2NDNraklBdUpOaTBKUU1zazllV3RiTVhvRXhmaUVkLVRCbkNpbktuSDdLZVNReTI3MG9jdmNXZmJPclQyUTBFOTFWbkhidjd4SQ?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T06:10:06+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "103d08d41c33",
+      "title": "元思无界4条产线落子永康，“上海研发、永康制造”协同推动具身智能量产",
+      "summary": "",
+      "source": "中国日报网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UZHFlZFdBbl9kSXVmS3EzQjVfYnZmSGpzTEllVU45SmVscVQxNXY3Nk1OdGxvOVgzVUFOYWpyazdoeUlzaXB3cXQ4NVN0alVrOG1XbFlNMkdGMEpXSEEzRm5SNXlpWDJHTE1OZEE4V1NGdHZlNXJXTll6OVY?oc=5",
+      "category": "robot",
+      "tags": [
+        "ai",
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T06:03:15+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "a887674fcc7f",
+      "title": "林肯新能源旗舰SUV谍照曝光：激光雷达上身，本土化信号明确",
+      "summary": "",
+      "source": "汽车之家",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52N3duU25SZUU4RU5KajhvSW5Ca2d2ZzRwc1NRMER4V0xIcXRyMndVMXh2bThOaUhCU2tqR0VUeUVLNlFrcXA0S29UeTF5bXhzaGVwMGpJUXFrMjg1T0E?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-31T05:32:42+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "ddea80e2ae06",
+      "title": "中国人形机器人产业加速发展 规模化生产成新挑战",
+      "summary": "",
+      "source": "8world",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52STd3dVRtNU13cEpDSWJMT3pRN0lsaTVYVHdnRWRXemV2alpjZm9QdEVpZTlucl85dEFVeUY0ZzNyTks5ZDZNejRCd2VNUEhRWnYzQ0d3U0lfRU1pYkZCbnctSDBTSUd4eUJnak4zM28wZDg4MkNzX1p3?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T05:25:47+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "a2f7add2a718",
+      "title": "机器人一台用磁不到两公斤 配额锁死的稀土永磁等不来台数红利",
+      "summary": "",
+      "source": "同花顺财经",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zY2RGaWU4Y0xHMTZiSXZBZllrNlE3X3VaZW4zQVlhR2RWa0tjZ01oU3ZZRi1WcWZ4N1hKSWE3UHdCVzFXZFUyV0NtU2RHdGdfeFViNHp2RUUxaDNsM3VlNA?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T04:13:51+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "0b6e9436cc77",
+      "title": "创新赋能，筑牢具身智能企业风险屏障——中国人寿财险上海分公司签发机器人产品责任险保单",
+      "summary": "",
+      "source": "上海新闻",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fN0RVY3d2Qk1UaS1OMTlHT2N0X1VsMTFUdW1mMVFEWWZVRWpvYjFsamx3WXpGWVgyZDJ3YTVVOVNfOWtUQ2VnWS1ibldHM0s3aTQ3ODJiX0x4NkNrZjdzakFGdHRWU2V1TEhLUQ?oc=5",
+      "category": "robot",
+      "tags": [
+        "ai",
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T03:28:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "6f778e896751",
+      "title": "禾赛-W（02525）扬升8.49% 机构料27年激光雷达业务贡献可观利润 物理AI业务打开成长空间-证券之星",
+      "summary": "",
+      "source": "证券之星",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nLVBIX0cwVHV6U2o2NFR2YlQxY2N5UHljc1R1eGFzd1lYU0Q2cFNEOGRPYnd6a053cXhnVDFPeXZWTWlERGVGYnB1dkpEcUx0TFlqX3N6Qk9kQ3JQNEE?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-31T02:14:53+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "f6869389fd7e",
+      "title": "从展位到工位：2026年国产人形机器人六大洞察",
+      "summary": "",
+      "source": "ThePaper.cn",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85RFJLOVFWdGxOZHdTalY3cy1NdWtzaTd5aDh5aUVlSlBuYlpQMEFVamxlUnNhNFltRmxSVmV0QzVtc2RQa0F3cG9GcXNldW4zUHU2M01QQWZMQ2ViZldueg?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T02:03:27+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "4ce5608c3ffb",
+      "title": "【我的2026】中国机器人“会飞”的一年 我和世界共同见证",
+      "summary": "",
+      "source": "中国新闻网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1udDI1VWJnSXNreUV3WmlrOEVhd1B3Z2EwLXQxTS1LRFhWVTF3enVndk44RV9pUlJXaU9VMjQ0eTJ1WUlZWkxQR2RWYjN2Z3JxSWx6NEVSMlVwTzZDWTR0TjNqMzA3ZG5QbFRRYVEtU1NMMkJrbHhR?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T00:34:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "4315b9d8ccff",
+      "title": "行进中国｜为具身智能装上“最强大脑”",
+      "summary": "",
+      "source": "人民网－江苏频道",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LbXVOckc2aWRMZUZ3MS1ESFhRazJyMzYwaWJsWkxYSlIzRUY2Z1RyZHhDZ1hicmhqNVI4VXR2b3ZHMHE3eU5JQV9SM1JnMlhLRVd0aHV5UklHWWdGRldNVTA2VXpMZGZFQlE?oc=5",
+      "category": "robot",
+      "tags": [
+        "ai",
+        "robot"
+      ],
+      "publishedAt": "2026-12-30T14:25:00+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "21591e5abfbb",
+      "title": "中国经济圆桌会丨把握好人工智能对就业的影响",
+      "summary": "",
+      "source": "新华网",
+      "sourceFeed": "国内 AI 产业",
+      "sourceIcon": "microchip",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnNVpDYmVLeFl2bFdIdldEVVM0UFVneHJiSnlxN0g5MWlPZE9uZ0JCLVBSTnpEcUN4Tk9velExRFA2QnpoUGtlanVjdlIxUmF5Q01aNDA4WEZ5VGs3Vk5sUFBySEl2ZE1MbDZQTHJER2lmSndPNDJF?oc=5",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-30T12:28:37+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "2c4a2f7fda69",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "source": "量子位",
+      "sourceFeed": "量子位",
+      "sourceIcon": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-30T10:13:28+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "6564b0285164",
+      "title": "中国自动驾驶出租车技术领先的关键因素解析",
+      "summary": "",
+      "source": "Baidu AI Cloud",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PV1Izd19zUlBvVkM5YTBoSjR2T0N2ZXFhcmtZOWdmcTFieEcwakhmcE5BWXd2eXFtbHRoYS1EWjBYRE8zeVJadnpQbnBWRG9YSUZFWVk2TUZzMGM?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-30T10:08:30+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "249be8e40c3a",
+      "title": "（经济观察）中国人形机器人试水“偶像经济”",
+      "summary": "",
+      "source": "光明网",
+      "sourceFeed": "国内机器人产业",
+      "sourceIcon": "controller",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91THZfa2VyT2ZmWnAtV1NlSDFrNzQ2RDkydFhNSGtCc0l4QXM5VUpoNHZuWmI2ZTlKalo5LUJXNWtkZ0tPaTBWdk9qa19CSXRKWjFoeXpGX0dkd1BLai1xblpnVWhEQQ?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-30T08:41:59+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "510df48dc7ea",
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+      "source": "量子位",
+      "sourceFeed": "量子位",
+      "sourceIcon": "qbitai",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-30T07:52:09+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "8f5f629e85aa",
+      "title": "日本赴华“科技考察团”再度兴起 人形机器人和自动驾驶备受瞩目",
+      "summary": "",
+      "source": "旅日侨网",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR0w3aDZpcnE0anpkTmJkOEFuODBZcHNrcDduam5jVVVuRjdFenY3YktodFo5R1VhbFVWUWxuSFFrRzh1V0lUVldqSHNYWGJrTmJiS3BWbUJCclAwZWRSeHJZVDJLMXQwWUtjeGFKUVFIV0h4cVJLUm1XUDFlekdZNGtRR1ZfVzZBZGc?oc=5",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-30T07:42:58+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "cfe66c9e9f01",
+      "title": "激光雷达模拟前端：TI、EPC和ADI守着，禾赛与速腾自研ASIC把价格压到200美元",
+      "summary": "",
+      "source": "搜狐网",
+      "sourceFeed": "国内机器人技术",
+      "sourceIcon": "settings",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0hwTHdnZzdPcWRYc0JLQVpkN09sMDN2X3BXbDFzUzVjQWt1aXV2X3VnSWdYZFFyR2lvRGJrYmlHYmtsU1FWc0NEeW9sWWtIb0FSMjYzNE9GOFZieVk2VjRUcl94VEU2eGtydnFoMFRDWTh2MFp0M3gwOGNUVmxkTVRtMGFkRlhW?oc=5",
+      "category": "lidar",
+      "tags": [
+        "lidar"
+      ],
+      "publishedAt": "2026-12-30T00:04:22+00:00",
+      "timeType": "published",
+      "language": "zh",
+      "scope": "china"
+    },
+    {
+      "id": "5bd3a11b8399",
+      "title": "How do you keep track of changes to a robot's safety settings in the field?",
+      "summary": "From 20 January, new machines sold in the EU must collect evidence when their software or configuration is changed, and keep a log of safety software versions for five years (Machinery Regulation 2023/1230, Annex III, 1.1.9 and 1.2.1(f)). On 31 December a standard on this, EN 50742, was added to the",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/how-do-you-keep-track-of-changes-to-a-robots-safety-settings-in-the-field/61687",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T14:31:38+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "3970face6aa1",
+      "title": "My Discourse Thread has been flaghed as Spam",
+      "summary": "Hello there! I have started a long thread about the Supervisory Gate and is hidden because of the community flaghing it as Spam and promotional. This is realy unfair and i want to ask you to revise this post. The only thing i wanted is to give value especialy with the failures mentions and this has ",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/my-discourse-thread-has-been-flaghed-as-spam/61679",
+      "category": "ros2",
+      "tags": [
+        "ros2"
+      ],
+      "publishedAt": "2026-12-31T07:23:23+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "e8062c10a6d2",
+      "title": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
+      "summary": "arXiv:2612.47340v1 Announce Type: new \nAbstract: Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights. Adapting a chunked flow policy from clean data alone leaves",
+      "source": "arXiv CS.RO",
+      "sourceFeed": "arXiv CS.RO",
+      "sourceIcon": "arxiv",
+      "url": "https://arxiv.org/abs/2612.47340",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-31T05:00:00+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "f43069398657",
+      "title": "Topological Root Isolation on Spherical Polygons for Exact Circular, Elliptical, and Oblique Cylinder Reconstruction",
+      "summary": "arXiv:2612.47388v1 Announce Type: new \nAbstract: Fitting cylindrical surfaces to three-dimensional point sets is a fundamental problem in computational geometry, computer-aided reverse engineering, and solid modeling. Because the unknown axis orientation introduces non-linearity into the surface con",
+      "source": "arXiv CS.RO",
+      "sourceFeed": "arXiv CS.RO",
+      "sourceIcon": "arxiv",
+      "url": "https://arxiv.org/abs/2612.47388",
+      "category": "ros2",
+      "tags": [
+        "ros2"
+      ],
+      "publishedAt": "2026-12-31T05:00:00+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "e3d544cee6df",
+      "title": "Pain as a Common Interface Between Failure Models and Robot Policies",
+      "summary": "arXiv:2612.47391v1 Announce Type: new \nAbstract: The joints of robots fail in many ways: motors overheat, gears wear, cracks grow. Today a robot is prepared for each of these failures separately. For example, a thermal model predicts how hot a motor gets, and a walking controller is trained to keep ",
+      "source": "arXiv CS.RO",
+      "sourceFeed": "arXiv CS.RO",
+      "sourceIcon": "arxiv",
+      "url": "https://arxiv.org/abs/2612.47391",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T05:00:00+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "ba3ebaf3c872",
+      "title": "One Trajectory, Whole-Body Control",
+      "summary": "arXiv:2612.47406v1 Announce Type: new \nAbstract: AI agents increasingly invoke manipulation skills by specifying end-effector trajectories. How much information must an agent provide to control a humanoid? For the motions studied, one timed XYZ path for a wrist or ankle suffices. The agent gives the",
+      "source": "arXiv CS.RO",
+      "sourceFeed": "arXiv CS.RO",
+      "sourceIcon": "arxiv",
+      "url": "https://arxiv.org/abs/2612.47406",
+      "category": "ai",
+      "tags": [
+        "ai"
+      ],
+      "publishedAt": "2026-12-31T05:00:00+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "58dcc470a349",
+      "title": "When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery",
+      "summary": "arXiv:2612.47421v1 Announce Type: new \nAbstract: A foothold that appears stable may sink or slide only when a legged robot transfers weight onto it. The robot may remain upright yet be unable to take another step. How can it withdraw the affected foot, restore support, and continue toward its origin",
+      "source": "arXiv CS.RO",
+      "sourceFeed": "arXiv CS.RO",
+      "sourceIcon": "arxiv",
+      "url": "https://arxiv.org/abs/2612.47421",
+      "category": "robot",
+      "tags": [
+        "robot"
+      ],
+      "publishedAt": "2026-12-31T05:00:00+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "4af8acfcd5c3",
+      "title": "GLOBAL AI AUTOMATION — call for supervised pilot feedback (experimental)",
+      "summary": "Hello everyone, I am sharing **GLOBAL AI AUTOMATION** once here in Projects and asking for honest technical feedback and, where appropriate, interest in a small supervised pilot. Please reply in this topic; I will not repeatedly promote it or send unsolicited messages. ## What it is An experimental ",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/global-ai-automation-call-for-supervised-pilot-feedback-experimental/61671",
+      "category": "ros2",
+      "tags": [
+        "ros2"
+      ],
+      "publishedAt": "2026-12-31T00:33:51+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "f73ce44bf4f4",
+      "title": "octomap-rs: drop-in OctoMap replacement in Rust, 4-6× faster on one core",
+      "summary": "Hi all, I rewrote OctoMap in Rust as a personal project, using AI coding agents (Claude Code and Google Antigravity). I was curious how far I could get. It builds the same maps as OctoMap, only faster. You can use it as a replacement for octomap_server in ROS 2, or from C++, Python and Rust. Time pe",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/octomap-rs-drop-in-octomap-replacement-in-rust-4-6x-faster-on-one-core/61670",
+      "category": "ros2",
+      "tags": [
+        "ros2"
+      ],
+      "publishedAt": "2026-12-31T00:32:49+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    },
+    {
+      "id": "cf12b7c91847",
+      "title": "Why Reliable OTA Updates Matter for Connected and Autonomous Vehicles",
+      "summary": "As connected and autonomous vehicles become more software-driven, reliable Over-the-Air (OTA) updates are becoming increasingly important. Secure software delivery, bandwidth efficiency, update verification, and recovery mechanisms all play a key role in maintaining vehicle reliability. Technologies",
+      "source": "ROS Discourse",
+      "sourceFeed": "ROS Discourse",
+      "sourceIcon": "ros",
+      "url": "https://discourse.openrobotics.org/t/why-reliable-ota-updates-matter-for-connected-and-autonomous-vehicles/61668",
+      "category": "ros2",
+      "tags": [
+        "ros2"
+      ],
+      "publishedAt": "2026-12-31T00:32:38+00:00",
+      "timeType": "published",
+      "language": "en",
+      "scope": "global"
+    }
+  ],
+  "categories": [
+    {
+      "key": "ros2",
+      "label": "ROS2",
+      "icon": "settings"
+    },
+    {
+      "key": "robot",
+      "label": "机器人",
+      "icon": "controller"
+    },
+    {
+      "key": "lidar",
+      "label": "激光雷达",
+      "icon": "target"
+    },
+    {
+      "key": "camera",
+      "label": "深度相机",
+      "icon": "camera"
+    },
+    {
+      "key": "ai",
+      "label": "AI",
+      "icon": "microchip"
+    },
+    {
+      "key": "sensor",
+      "label": "传感器",
+      "icon": "connection"
+    }
+  ],
+  "total": 41,
+  "generatedAt": "2026-12-31T19:49:04.368537+00:00",
+  "freshness": {
+    "windowHours": 48,
+    "updateIntervalHours": 12,
+    "sourceCount": 26,
+    "newestPublishedAt": "2026-12-31T06:53:11+00:00",
+    "oldestPublishedAt": "2026-12-31T00:32:38+00:00"
+  },
+  "audience": {
+    "city": "合肥",
+    "country": "中国",
+    "language": "zh-CN"
+  },
+  "sourceHealth": [
+    {
+      "name": "合肥产业动态",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "name": "国内机器人产业",
+      "count": 13,
+      "status": "ok"
+    },
+    {
+      "name": "国内 AI 产业",
+      "count": 3,
+      "status": "ok"
+    },
+    {
+      "name": "国内机器人技术",
+      "count": 11,
+      "status": "ok"
+    },
+    {
+      "name": "ROS Discourse",
+      "count": 15,
+      "status": "ok"
+    },
+    {
+      "name": "IEEE Spectrum Robotics",
+      "count": 0,
+      "status": "empty"
+    },
+    {
+      "name": "The Robot Report",
+      "count": 2,
+      "status": "ok"
+    },
+    {
+      "name": "arXiv CS.RO",
+      "count": 15,
+      "status": "ok"
+    },
+    {
+      "name": "TechCrunch Robotics",
+      "count": 1,
+      "status": "ok"
+    },
+    {
+      "name": "MIT Robotics",
+      "count": 0,
+      "status": "empty"
+    },
+    {
+      "name": "ScienceDaily Robotics",
+      "count": 0,
+      "status": "empty"
+    },
+    {
+      "name": "Google DeepMind",
+      "count": 0,
+      "status": "empty"
+    },
+    {
+      "name": "机器之心",
+      "count": 0,
+      "status": "empty"
+    },
+    {
+      "name": "量子位",
+      "count": 2,
+      "status": "ok"
+    }
+  ]
+}
